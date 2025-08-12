@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fashion Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<header>
+    <div class="logo">FashionStore</div>
+    <h1>welcome</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#featured">Featured</a>
+    </nav>
+</header>
+
+
+<section id="home" class="hero">
+    <div class="hero-text">
+        <h1>New Arrivals</h1>
+        <p>Trendy & Stylish Outfits for Every Occasion</p>
+        <button>Shop Now</button>
+    </div>
+</section>
+
+
+<section class="features">
+    <div class="feature">
+        <h3>Free Shipping</h3>
+        <p>On all orders over $50</p>
+    </div>
+    <div class="feature">
+        <h3>Secure Payment</h3>
+        <p>100% secure payment</p>
+    </div>
+    <div class="feature">
+        <h3>Easy Returns</h3>
+        <p>30 days return policy</p>
+    </div>
+</section>
+
+
+<section id="products" class="products">
+    <h2>Latest Products</h2>
+    <div class="product-grid">
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/ca/32/8d/ca328d9e3876f03607cf40ec61517c85.jpg" alt="Product 1">
+            <h3>Floral Dress</h3>
+            <p>$49.99</p>
+            <button onclick="addToCart('Floral Dress', 49.99)">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/6c/28/54/6c285481d895a22e83fb61bc930bb880.jpg" alt="Product 2">
+            <h3>Summer Dress</h3>
+            <p>$39.99</p>
+            <button onclick="addToCart('Summer Dress', 39.99)">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/29/37/38/293738b10db8ad86618d4992089046fc.jpg" alt="Product 3">
+            <h3>Casual Maxi</h3>
+            <p>$59.99</p>
+            <button onclick="addToCart('Casual Maxi', 59.99)">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="https://i.pinimg.com/1200x/b2/85/68/b285684003971febeeb4a6aa54e4603b.jpg" alt="Product 4">
+            <h3>Evening Gown</h3>
+            <p>$79.99</p>
+            <button onclick="addToCart('Evening Gown', 79.99)">Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+
+<section id="featured" class="products">
+    <h2>Featured Items</h2>
+    <div class="product-grid">
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/db/d8/24/dbd824765ca593094414fdbba2a5a450.jpg" alt="Sweater">
+            <h3>Pink Sweater</h3>
+            <p>$35.00</p>
+            <button onclick="addToCart('Pink Sweater', 35)">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="https://i.pinimg.com/1200x/b5/a9/c6/b5a9c621af243a2980c56505c58e3e92.jpg" alt="Dress">
+            <h3>Red Dress</h3>
+            <p>$48.00</p>
+            <button onclick="addToCart('Red Dress', 48)">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="https://i.pinimg.com/1200x/4d/ea/f4/4deaf4f101a26114c968d58fc2f7c4b7.jpg" alt="Beige Sweater">
+            <h3>Beige Sweater</h3>
+            <p>$39.00</p>
+            <button onclick="addToCart('Beige Sweater', 39)">Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<footer id="contact">
+    <div class="footer-content">
+        <div>
+            <h4>About Us</h4>
+            <p>Fashion Store is your go-to shop for trendy outfits and accessories.</p>
+        </div>
+        <div>
+            <h4>Quick Links</h4>
+            <p>Home</p>
+            <p>Products</p>
+            <p>Contact</p>
+        </div>
+        <div>
+            <h4>Follow Us</h4>
+            <p>Facebook</p>
+            <p>Instagram</p>
+        </div>
+    </div>
+    <p class="copyright">© 2025 Fashion Store. All rights reserved.</p>
+</footer>
+
+<script src="style.js"></script>
+</body>
+</html>
